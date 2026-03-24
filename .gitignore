@@ -1,0 +1,21 @@
+# Python/Flask Backend
+backend/venv/
+backend/__pycache__/
+backend/instance/
+backend/.pytest_cache/
+*.pyc
+*.pyo
+
+# Ignore local SQLite database
+backend/jobtracker.db
+
+# Frontend/Node
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.npm/
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
